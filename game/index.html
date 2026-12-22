@@ -40,10 +40,10 @@ td,th{padding:6px 16px;text-align:left}tr.me{background:#ffd94d}th{background:#1
 <div class="panel" id="atlas"><h1>ATLAS — PICK YOUR CUP</h1><h2>6 CIRCUITS · 3 CUPS · 84 NAMED CORNERS - PRESS R FOR REVERSE</h2><div id="cards"></div></div>
 <div class="panel" id="finish"><h1>PHOTO FINISH</h1><h2>ITEM GATE GP · PALM COVE · 3 LAPS</h2><div id="tableWrap"></div>
 <div id="confetti"></div><div id="podium"></div><div id="podiumNote">You crossed first.<br><br>Gate drifts paid <b id="gatePay">+18 KM/H</b> across the race.<br><br>Next cup unlocks: <b>Volcano Ash Cup</b>.</div></div>
-<script type="importmap">{"imports":{"three":"./vendor/three.module.js","three/addons/":"./vendor/addons/"}}</script>
+<script type="importmap">{"imports":{"three":"./vendor/three.min.js","three/addons/":"./vendor/addons/"}}</script>
 <script type="module">
 import * as THREE from 'three';
-import {GLTFLoader} from 'three/addons/loaders/GLTFLoader.js';
+import {GLTFLoader} from 'three/addons/loaders/GLTFLoader.min.js';
 const Q=new URLSearchParams(location.search), SHOT=Q.get('shot')||'', BOT=Q.has('bot');if(SHOT)document.getElementById('msg').style.display='none';
 const renderer=new THREE.WebGLRenderer({antialias:true});renderer.setSize(innerWidth,innerHeight);renderer.setPixelRatio(1);renderer.shadowMap.enabled=!SHOT;renderer.domElement.style.cssText='position:fixed;inset:0;display:block';document.body.appendChild(renderer.domElement);
 const scene=new THREE.Scene();scene.background=new THREE.Color(0x9fd8e8);scene.fog=new THREE.Fog(0x9fd8e8,120,320);
